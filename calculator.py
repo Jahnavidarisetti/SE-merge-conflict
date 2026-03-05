@@ -39,16 +39,11 @@ def modulo(a, b):
 def main():
     """Main function to run the calculator."""
     print("Welcome to the Simple Calculator!")
-    print("Operations: +, -, *, /, ^")
+    print("Operations: +, -, *, /, ^, %")
     
     try:
         num1 = float(input("Enter first number: "))
-        operator = input("Enter operator (+, -, *, /, ^): ")
-    print("Operations: +, -, *, /, %")
-    
-    try:
-        num1 = float(input("Enter first number: "))
-        operator = input("Enter operator (+, -, *, /, %): ")
+        operator = input("Enter operator (+, -, *, /, ^, %): ")
         num2 = float(input("Enter second number: "))
         
         if operator == "+":
